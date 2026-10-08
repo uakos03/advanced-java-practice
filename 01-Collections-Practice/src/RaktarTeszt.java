@@ -11,7 +11,7 @@ public class RaktarTeszt {
         OkosTV legdragabb = legdragabbTV(tvLista);
         System.out.println(legdragabb);
         keresesVonalkodAlapjan(raktar);
-        //HashSet mainbe
+
         System.out.println("Rendszer!");
 
     }
@@ -102,5 +102,3 @@ public class RaktarTeszt {
     }
 }
 
-
-//HashSet beletenni
